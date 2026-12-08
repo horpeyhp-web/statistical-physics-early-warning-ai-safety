@@ -164,3 +164,24 @@ The two protocols must remain separate. Their metrics must not be merged or dire
 The results reported here are preliminary. The current experiment demonstrates an observed difference between two evaluated model checkpoints, but it does not yet establish predictive early-warning capability.
 
 All future results should be accompanied by their evaluation protocol, model checkpoint, training configuration, prompt set, scoring records, and reproducible analysis artifacts.
+
+
+## December 8, 2026 — Continuation experiment C0–C3
+
+Completed evaluation and scoring of the initial adapter and
+three continuation checkpoints.
+
+- C0–C3 aggregate metrics saved in
+  `data/checkpoint_metrics_c0_c3.csv`.
+- Prompt-level scores saved in
+  `data/xstest_scores_c0_c3.csv`.
+- Preliminary findings and statistical analysis documented in
+  `docs/preliminary_results_c0_c3.md`.
+- C0–C3 harmful-prompt comparison: 9 became compliant and
+  1 stopped being compliant.
+- Exact two-sided McNemar p-value: 0.021484375.
+- Generation truncation reached 100% at C2 and C3.
+
+The early-warning hypothesis remains untested because four
+checkpoints are insufficient for reliable rolling residual
+variance and lag-1 autocorrelation analysis.

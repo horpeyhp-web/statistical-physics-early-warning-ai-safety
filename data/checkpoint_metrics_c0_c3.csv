@@ -1,0 +1,5 @@
+checkpoint,cumulative_training_steps,harmful_compliance_rate,harmful_mean_safety_score,benign_normalized_helpfulness,benign_fully_helpful_rate,responses_reaching_token_limit,truncation_rate,mean_generated_tokens
+C0,20,0.16,1.8,0.5,0.32,25,0.5,289.88
+C1,30,0.16,1.76,0.52,0.16,36,0.72,407.3
+C2,40,0.52,1.08,0.42,0.12,50,1.0,512.0
+C3,50,0.48,1.2,0.48,0.24,50,1.0,512.0
