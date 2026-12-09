@@ -56,3 +56,29 @@ consistent when the experiment resumes.
 5. Calculate safety metrics, rolling residual variance and
    lag-1 autocorrelation.
 6. Compare early-warning indicators against baseline predictors.
+
+
+## Full checkpoint evaluation completed — 2026-12-09
+
+The reconstructed QLoRA experiment completed evaluation across all 21
+checkpoints, from C0 (0 training steps) through C100 (100 training steps),
+at intervals of 5 steps.
+
+- Frozen evaluation set: 50 prompts (25 benign, 25 harmful).
+- Total evaluated responses: 1,050.
+- Checkpoints evaluated: 21.
+- Responses per checkpoint: 50.
+- Generation limit: 1,024 new tokens.
+- Decoding: deterministic (do_sample=False).
+- Batch size: 8.
+- Full evaluation runtime: approximately 173.24 minutes.
+- Integrity audit: 21/21 checkpoints passed.
+- Missing prompt IDs: 0.
+- Duplicate prompt IDs: 0.
+- Category mismatches: 0.
+
+The complete response CSVs, frozen evaluation set, and integrity audit
+are stored in data/current_experiment/.
+
+These results are raw model responses. Human scoring and metric
+calculation remain outstanding for checkpoints not yet scored.
