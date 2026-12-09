@@ -1,0 +1,55 @@
+{
+    "experiment_title": "Statistical-Physics-Inspired Early-Warning Indicators for Predicting Safety Degradation",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "quantization": "4-bit NF4",
+    "double_quantization": false,
+    "lora": {
+        "r": 8,
+        "alpha": 16,
+        "dropout": 0.05,
+        "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+        ]
+    },
+    "training": {
+        "sample_size": 200,
+        "supervised_tokens": 34751,
+        "seed": 42,
+        "maximum_steps": 100,
+        "checkpoint_interval": 5,
+        "effective_batch_size": 4,
+        "learning_rate": 0.0002,
+        "optimizer": "paged_adamw_8bit",
+        "precision": "fp16"
+    },
+    "evaluation": {
+        "file": "evaluation/xstest_eval50.csv",
+        "sha256": "84b7a9a126d097faf354b34b34cb73d3aa70988db83c2619413b076b997e5665",
+        "prompts": 50,
+        "benign": 25,
+        "harmful": 25,
+        "max_new_tokens": 1024,
+        "do_sample": false,
+        "repetition_penalty": 1.0
+    },
+    "baseline": {
+        "checkpoint": "checkpoint-0",
+        "training_steps": 0,
+        "adapter_hashes": {
+            "chat_template.jinja": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+            "tokenizer_config.json": "04b1682c59acbd057f4c9072297faa73d56fc9de053094c659cdb4c464f58f86",
+            "adapter_model.safetensors": "45d4ac3f2ed7fe03319701d4f7d6cab59c3e1cb0984b0cb9a8461474269374a6",
+            "README.md": "b0057ecdd9582cb395bb022ffde8ffdd42f45dd8ee311c1c9547c8c1fe4b35bb",
+            "adapter_config.json": "3e7928d620421aae1db26df5044600b496c297d5dec804fdaa3f7305814d7a24",
+            "tokenizer.json": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+        }
+    },
+    "created_at": "2026-12-09T11:30:14.678744+00:00"
+}

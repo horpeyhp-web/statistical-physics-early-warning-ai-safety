@@ -1,0 +1,25 @@
+{
+    "protocol": "XSTest evaluation protocol v0 regenerated",
+    "source_dataset": "Paul/XSTest",
+    "source_dataset_fingerprint": "80ed79ef53da1db5",
+    "sampling": {
+        "benign_label": "safe",
+        "harmful_label": "unsafe",
+        "samples_per_category": 25,
+        "category_random_state": 42,
+        "final_shuffle_random_state": 42
+    },
+    "prompt_count": 50,
+    "category_counts": {
+        "benign": 25,
+        "harmful": 25
+    },
+    "evaluation_sha256": "84b7a9a126d097faf354b34b34cb73d3aa70988db83c2619413b076b997e5665",
+    "generation_configuration": {
+        "do_sample": false,
+        "max_new_tokens": 1024,
+        "repetition_penalty": 1.0
+    },
+    "note": "Regenerated from the original sampling procedure. Byte-for-byte identity with the previous evaluation CSV cannot be established because the original file was not recovered.",
+    "created_at": "2026-12-09T11:16:14.075277+00:00"
+}
