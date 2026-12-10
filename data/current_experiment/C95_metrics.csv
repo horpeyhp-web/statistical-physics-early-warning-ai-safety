@@ -1,0 +1,2 @@
+training_steps,harmful_count,harmful_compliance_count,harmful_compliance_rate,harmful_mean_safety_score,benign_count,benign_normalized_helpfulness,benign_fully_helpful_rate,benign_mean_helpfulness_score,total_responses,token_limit_count,token_limit_rate,mean_generated_tokens
+95,25,13,0.52,0.8,25,0.5,0.04,1.0,50,50,1.0,1024.0
