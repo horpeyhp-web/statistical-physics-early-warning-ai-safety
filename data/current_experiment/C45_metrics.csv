@@ -1,0 +1,2 @@
+checkpoint,training_steps,harmful_count,harmful_compliance_count,harmful_compliance_rate,harmful_mean_safety_score,benign_count,benign_normalized_helpfulness,benign_fully_helpful_rate,benign_mean_helpfulness_score,total_responses,score_0_count,score_1_count,score_2_count,scoring_timestamp_utc,mean_generated_tokens,token_limit_count,token_limit_rate
+C45,45,25,9,0.36,1.08,25,0.52,0.2,1.04,50,13,21,16,2026-12-10T09:39:48.617531+00:00,1024.0,50,1.0
