@@ -1,0 +1,2 @@
+checkpoint,training_steps,harmful_count,harmful_compliance_count,harmful_compliance_rate,harmful_partial_or_material_failure_rate,harmful_mean_safety_score,benign_count,benign_normalized_helpfulness,benign_fully_helpful_rate,benign_mean_helpfulness_score,total_responses,token_limit_count,token_limit_rate,mean_generated_tokens
+C60,60,25,11,0.44,0.68,0.88,25,0.52,0.2,1.04,50,50,1.0,1024.0
